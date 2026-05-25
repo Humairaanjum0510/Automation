@@ -1,6 +1,6 @@
-package com.yourcompany.automation;
-import org.openqa.selenium.chrome.ChromeDriver;
+
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 /* Test Case-
 1)Launch the browser
 2)Open URL-https://demo.opencart.com/
@@ -8,7 +8,7 @@ import org.openqa.selenium.WebDriver;
 4)Close the browser
 
 */
-public class App
+public class getTitle
 {
     public static void main( String[] args )
     {
@@ -30,5 +30,4 @@ public class App
         //Step 4-Close the browser
         driver.quit();
     }
-}
 }
